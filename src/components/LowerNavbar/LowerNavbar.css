@@ -1,0 +1,27 @@
+.lowerNavbar {
+  border-bottom: 1px solid rgb(232, 234, 238);
+  background-color: #f5f5f5;
+}
+
+.siteTitle {
+  font-family: var(--secondaryFont), Helvetica, sans-serif;
+  color: var(--colorOne);
+}
+
+.navItem {
+  font-family: var(--secondaryFont);
+  font-weight: 400;
+  font-size: 20px;
+  border: 1px solid transparent;
+  color: var(--colorOne);
+}
+
+.navItem:hover {
+  background-color: var(--colorOne);
+  color: #fff;
+  text-decoration: underline;
+}
+
+.verticalLine {
+  border-left: 1px solid var(--colorOne);
+}
